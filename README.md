@@ -9,4 +9,12 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Sourya078/dsa_problem/tree/master/0278-first-bad-version) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Sourya078/dsa_problem/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/Sourya078/dsa_problem/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
