@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Sourya078/dsa_problem/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 ## Interactive
 |  |
 | ------- |
@@ -13,6 +14,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Sourya078/dsa_problem/tree/master/0125-valid-palindrome) |
+| [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 ## String
 |  |
 | ------- |
@@ -21,12 +23,15 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
