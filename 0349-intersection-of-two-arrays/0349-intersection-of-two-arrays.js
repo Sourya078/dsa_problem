@@ -4,13 +4,11 @@
  * @return {number[]}
  */
 var intersection = function(nums1, nums2) {
-    let res=new Set(nums1);
-    let res1=new Set();
+    let res=new Set();
     for(let val of nums2){
-        if(res.has(val)){
-            res1.add(val);
+        if(nums1.includes(val)){
+            res.add(val);
         }
     }
-    res3=Array.from(res1);
-    return res3;
+    return Array.from(res);
 };
