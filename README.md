@@ -24,6 +24,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
+| [0485-max-consecutive-ones](https://github.com/Sourya078/dsa_problem/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
