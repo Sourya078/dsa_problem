@@ -8,6 +8,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Sourya078/dsa_problem/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/Sourya078/dsa_problem/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
+| [0875-koko-eating-bananas](https://github.com/Sourya078/dsa_problem/tree/master/0875-koko-eating-bananas) |
 ## Interactive
 |  |
 | ------- |
@@ -32,6 +33,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/Sourya078/dsa_problem/tree/master/0240-search-a-2d-matrix-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/Sourya078/dsa_problem/tree/master/0485-max-consecutive-ones) |
+| [0875-koko-eating-bananas](https://github.com/Sourya078/dsa_problem/tree/master/0875-koko-eating-bananas) |
 ## Hash Table
 |  |
 | ------- |
