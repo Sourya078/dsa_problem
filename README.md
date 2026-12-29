@@ -17,6 +17,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Sourya078/dsa_problem/tree/master/0015-3sum) |
 | [0125-valid-palindrome](https://github.com/Sourya078/dsa_problem/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sourya078/dsa_problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
@@ -30,6 +31,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Sourya078/dsa_problem/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/Sourya078/dsa_problem/tree/master/0015-3sum) |
 | [0074-search-a-2d-matrix](https://github.com/Sourya078/dsa_problem/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sourya078/dsa_problem/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
@@ -45,6 +47,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Sourya078/dsa_problem/tree/master/0015-3sum) |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
 ## Trie
