@@ -41,11 +41,13 @@
 | [0485-max-consecutive-ones](https://github.com/Sourya078/dsa_problem/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/Sourya078/dsa_problem/tree/master/0643-maximum-average-subarray-i) |
 | [0875-koko-eating-bananas](https://github.com/Sourya078/dsa_problem/tree/master/0875-koko-eating-bananas) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sourya078/dsa_problem/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sourya078/dsa_problem/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/Sourya078/dsa_problem/tree/master/0349-intersection-of-two-arrays) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sourya078/dsa_problem/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sorting
 |  |
 | ------- |
@@ -70,4 +72,5 @@
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/Sourya078/dsa_problem/tree/master/0643-maximum-average-subarray-i) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Sourya078/dsa_problem/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Sourya078/dsa_problem/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 <!---LeetCode Topics End-->
